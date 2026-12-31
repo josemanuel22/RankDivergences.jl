@@ -1,0 +1,12 @@
+Julia 1.10.10 | Linux CPU | Flux 0.16.17 | Lux 1.33.0 | Zygote 0.7.25 | ForwardDiff 1.5.1
+Test Summary:   | Pass  Total  Time
+RankDivergences |   83     83  5.5s
+     Testing RankDivergences tests passed 
+Flux: 1.8408366 -> 0.12482798
+Lux: 1.015574 -> 0.012633091
+Test Summary:                          | Pass  Total   Time
+Automatic differentiation and training |   16     16  33.4s
+benchmark/run.jl | median elapsed after warmup | allocated memory | value
+fresh | 0.018 ms | 5472 bytes | 0.0690155029296875
+shared | 0.128 ms | 17968 bytes | 0.01939612523039241
+soft | 5.804 ms | 6309728 bytes | 0.016320835552050796
