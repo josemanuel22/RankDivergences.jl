@@ -11,7 +11,14 @@ julia --project -e 'using Pkg; Pkg.instantiate(); Pkg.test()'
 julia --project
 ```
 
-In another Julia environment, use `import Pkg; Pkg.develop(path="/absolute/path/to/RankDivergences.jl")`. This is a local development package.
+In another Julia environment, use `import Pkg; Pkg.develop(path="/absolute/path/to/RankDivergences.jl")`. For installation directly from GitHub, use:
+
+```julia
+import Pkg
+Pkg.add(url="https://github.com/josemanuel22/RankDivergences.jl")
+```
+
+Registration in Julia General has been requested.
 
 ```julia
 using RankDivergences, Random
@@ -91,3 +98,7 @@ Use `tau=0.1f0` and `directions(rng,d,L; T=Float32)` for Float32 data. Tune the 
 ## Scientific reference
 
 [Approximating f-Divergences with Rank Statistics](https://arxiv.org/abs/2601.22784), Definition 2.2 and equations (7)–(8). This package implements the rank discrepancy and smooth histogram. The proximal refinement algorithm and full paper experiments are outside this release.
+
+## Citation and license
+
+If you use this software, see [CITATION.cff](CITATION.cff) for citation metadata and cite the scientific reference above when using its methods. The software is distributed under the [MIT license](LICENSE).
